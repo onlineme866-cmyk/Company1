@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Princess Lanka | Trading & Hospitality Services Qatar</title>
+    <meta name="description" content="Princess Lanka Trading & Hospitality Service offers premium hospitality, trading, cleaning, facility management, and manpower supply services in Doha, Qatar.">
+    
+    <!-- Google Fonts: Playfair Display for headings & Montserrat for body text -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome for Premium Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom Style Sheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- 1. LOADING SCREEN -->
+    <div id="preloader" class="preloader-overlay">
+        <div class="loader-content">
+            <div class="loader-logo"><img src="logo.jpg" alt="Princess Lanka Logo"></div>
+            <div class="loader-brand">PRINCESS LANKA</div>
+            <div class="loader-bar-bg">
+                <div id="loader-progress" class="loader-bar-fill"></div>
+            </div>
+            <div class="loader-text">Loading Excellence... <span id="loader-percentage">0%</span></div>
+        </div>
+    </div>
+
+    <!-- BACKGROUND PARTICLE CANVAS -->
+    <canvas id="particle-canvas"></canvas>
+
+    <!-- 2. STICKY NAVIGATION BAR -->
+    <header id="navbar" class="main-header">
+        <div class="nav-container">
+            <a href="#home" class="logo-link">
+                <img src="logo.jpg" alt="Princess Lanka Logo" class="logo-img">
+                <span class="logo-title">PRINCESS LANKA</span>
+            </a>
+            
+            <nav class="nav-menu" id="nav-menu">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#services" class="nav-link">Services</a></li>
+                    <li><a href="#gallery" class="nav-link">Gallery</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+            
+            <button class="hamburger-menu" id="hamburger-btn" aria-label="Toggle Navigation">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+        </div>
+    </header>
+
+    <!-- 3. HERO SECTION -->
+    <section id="home" class="hero-section">
+        <!-- Hero Slideshow Background -->
+        <div class="hero-slideshow">
+            <div class="slide active" style="background-image: linear-gradient(rgba(3, 7, 18, 0.65), rgba(3, 7, 18, 0.85)), url('https://images.unsplash.com/photo-1578894381163-e72c17f2d45f?auto=format&fit=crop&w=1920&q=80');"></div>
+            <div class="slide" style="background-image: linear-gradient(rgba(3, 7, 18, 0.65), rgba(3, 7, 18, 0.85)), url('https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=1920&q=80');"></div>
+            <div class="slide" style="background-image: linear-gradient(rgba(3, 7, 18, 0.65), rgba(3, 7, 18, 0.85)), url('https://images.unsplash.com/photo-1544025162-d76694265947?auto=format&fit=crop&w=1920&q=80');"></div>
+            <div class="slide" style="background-image: linear-gradient(rgba(3, 7, 18, 0.65), rgba(3, 7, 18, 0.85)), url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?auto=format&fit=crop&w=1920&q=80');"></div>
+        </div>
+        
+        <div class="hero-content">
+            <span class="hero-tagline scroll-reveal">Luxurious Services in Qatar</span>
+            <h1 class="hero-title scroll-reveal">Princess Lanka <br><span class="highlight-gold">Trading & Hospitality</span></h1>
+            
+            <div class="typewriter-container scroll-reveal">
+                <span class="typewriter-prefix">We Deliver: </span>
+                <span id="typewriter-text" class="typewriter-text"></span><span class="cursor">|</span>
+            </div>
+            
+            <div class="hero-cta scroll-reveal">
+                <a href="#contact" class="btn btn-gold">Contact Us <i class="fa-solid fa-paper-plane"></i></a>
+                <a href="https://wa.me/97470681469" target="_blank" rel="noopener noreferrer" class="btn btn-green">WhatsApp Now <i class="fa-brands fa-whatsapp"></i></a>
+            </div>
+        </div>
+        
+        <!-- Slideshow Dot Navigation -->
+        <div class="slideshow-dots" id="slideshow-dots">
+            <span class="dot active" data-index="0"></span>
+            <span class="dot" data-index="1"></span>
+            <span class="dot" data-index="2"></span>
+            <span class="dot" data-index="3"></span>
+        </div>
+    </section>
+
+    <!-- 4. ABOUT SECTION -->
+    <section id="about" class="about-section padding-y">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">Who We Are</span>
+                <h2 class="section-title">Serving Qatar with Distinction</h2>
+                <div class="gold-divider"></div>
+            </div>
+            
+            <div class="about-grid">
+                <!-- Text Content -->
+                <div class="about-text-content scroll-reveal">
+                    <p class="lead-text">Based in the heart of Doha, Qatar, <strong>Princess Lanka Trading & Hospitality Service</strong> has established itself as an elite partner for commercial, corporate, and residential solutions.</p>
+                    <p class="body-text">We bridge the gap between world-class Sri Lankan hospitality, professional diligence, and the dynamic requirements of Qatar's rapid growth. Our services span premium hospitality, multi-sector trading, industrial cleaning, facility management, logistics support, and manpower solutions.</p>
+                    <p class="body-text">Through a rigorous standard of selection, premium training modules, and absolute customer-centric commitment, we ensure that every partnership glows with the signature luxury and reliability of the Princess Lanka brand.</p>
+                    
+                    <!-- Counters Grid -->
+                    <div class="counters-grid" id="counters-section">
+                        <div class="counter-card glass-card">
+                            <div class="counter-number highlight-gold" data-target="500">0</div>
+                            <div class="counter-label">Satisfied Clients</div>
+                        </div>
+                        <div class="counter-card glass-card">
+                            <div class="counter-number highlight-gold" data-target="850">0</div>
+                            <div class="counter-label">Projects Completed</div>
+                        </div>
+                        <div class="counter-card glass-card">
+                            <div class="counter-number highlight-gold" data-target="10">0</div>
+                            <div class="counter-label">Years Experience</div>
+                        </div>
+                        <div class="counter-card glass-card">
+                            <div class="counter-number highlight-gold" data-target="50">0</div>
+                            <div class="counter-label">Team Members</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Overlapping Image Panel -->
+                <div class="about-images-container scroll-reveal">
+                    <div class="image-frame-under">
+                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="Princess Lanka Corporate Team Operations in Qatar">
+                    </div>
+                    <div class="image-frame-over">
+                        <img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=800&q=80" alt="Hospitality Excellence Qatar">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. SERVICES SECTION -->
+    <section id="services" class="services-section padding-y">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">Our Expertise</span>
+                <h2 class="section-title">Premium Luxury Solutions</h2>
+                <div class="gold-divider"></div>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Card 1: Hospitality Services -->
+                <div class="service-card glass-card scroll-reveal">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fa-solid fa-hotel"></i>
+                    </div>
+                    <h3 class="service-card-title">Hospitality Services</h3>
+                    <p class="service-card-desc">World-class hospitality staffing, room management, front-office solutions, and guest relation services tailored for high-end luxury establishments.</p>
+                </div>
+                
+                <!-- Card 2: Trading Services -->
+                <div class="service-card glass-card scroll-reveal">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fa-solid fa-chart-line"></i>
+                    </div>
+                    <h3 class="service-card-title">Trading Services</h3>
+                    <p class="service-card-desc">Elite global sourcing and trading services. Providing premium supplies, hospitality goods, and commercial products with strict quality assurance.</p>
+                </div>
+                
+                <!-- Card 3: Cleaning Services -->
+                <div class="service-card glass-card scroll-reveal">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fa-solid fa-broom"></i>
+                    </div>
+                    <h3 class="service-card-title">Cleaning Services</h3>
+                    <p class="service-card-desc">Spotless deep cleaning solutions for residential complexes, high-rise corporate towers, luxury showrooms, and commercial spaces across Qatar.</p>
+                </div>
+                
+                <!-- Card 4: Manpower Supply -->
+                <div class="service-card glass-card scroll-reveal">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fa-solid fa-users-gear"></i>
+                    </div>
+                    <h3 class="service-card-title">Manpower Supply</h3>
+                    <p class="service-card-desc">Connecting businesses with highly-skilled, reliable workers. Experienced catering staffs, office admins, hospitality personnel, and support workers.</p>
+                </div>
+                
+                <!-- Card 5: Facility Management -->
+                <div class="service-card glass-card scroll-reveal">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fa-solid fa-screwdriver-wrench"></i>
+                    </div>
+                    <h3 class="service-card-title">Facility Management</h3>
+                    <p class="service-card-desc">Integrated property and infrastructure support services, assuring preventive maintenance, luxury property upkeep, and smooth facilities operations.</p>
+                </div>
+                
+                <!-- Card 6: Delivery & Support Services -->
+                <div class="service-card glass-card scroll-reveal">
+                    <div class="card-glow"></div>
+                    <div class="service-icon">
+                        <i class="fa-solid fa-truck-fast"></i>
+                    </div>
+                    <h3 class="service-card-title">Delivery & Support</h3>
+                    <p class="service-card-desc">Swift, professional commercial delivery coordination, logistics support, and custom dispatch solutions keeping your enterprise operations seamless.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. GALLERY SECTION -->
+    <section id="gallery" class="gallery-section padding-y">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">Visual Showcase</span>
+                <h2 class="section-title">Our Portfolio in Action</h2>
+                <div class="gold-divider"></div>
+            </div>
+            
+            <div class="gallery-masonry scroll-reveal">
+                <!-- Grid items (8 images) -->
+                <div class="gallery-item" data-index="0" data-src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=800&q=80" alt="Doha Qatar Skyscrapers">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Corporate Trading Hub</span>
+                        <span class="gallery-category">Qatar Operations</span>
+                        <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-index="1" data-src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=800&q=80" alt="Luxury Hotel Reception Doha">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Luxury Hotel Lobby</span>
+                        <span class="gallery-category">Hospitality</span>
+                        <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-index="2" data-src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1497366216548-37526070297c?auto=format&fit=crop&w=800&q=80" alt="Corporate Office Spaces">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Corporate Facilities</span>
+                        <span class="gallery-category">Facility Management</span>
+                        <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-index="3" data-src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1581578731548-c64695cc6952?auto=format&fit=crop&w=800&q=80" alt="Professional Sanitization Service">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Sanitization Services</span>
+                        <span class="gallery-category">Cleaning Services</span>
+                        <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-index="4" data-src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=800&q=80" alt="Logistics Trading Cargo">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Global Logistics Sourcing</span>
+                        <span class="gallery-category">Trading Services</span>
+                        <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-index="5" data-src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?auto=format&fit=crop&w=800&q=80" alt="Construction Manpower Supply">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Commercial Builders</span>
+                        <span class="gallery-category">Manpower Supply</span>
+                        <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-index="6" data-src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=800&q=80" alt="Luxury Lounge Reception">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Bespoke Lounge Area</span>
+                        <span class="gallery-category">Hospitality</span>
+                        <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+                    </div>
+                </div>
+                
+                <div class="gallery-item" data-index="7" data-src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&w=1200&q=80">
+                    <img src="https://images.unsplash.com/photo-1590080875515-8a3a8dc5735e?auto=format&fit=crop&w=800&q=80" alt="Traditional Middle East Hospitality">
+                    <div class="gallery-overlay">
+                        <span class="gallery-title">Cultural Hospitality Experience</span>
+                        <span class="gallery-category">Services</span>
+                        <i class="fa-solid fa-magnifying-glass-plus gallery-icon"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- LIGHTBOX PREVIEW MODAL -->
+    <div id="lightbox" class="lightbox-modal">
+        <span class="lightbox-close" id="lightbox-close">&times;</span>
+        <button class="lightbox-prev" id="lightbox-prev" aria-label="Previous image"><i class="fa-solid fa-chevron-left"></i></button>
+        <div class="lightbox-content-wrapper">
+            <img class="lightbox-img" id="lightbox-img" src="" alt="Preview">
+            <div class="lightbox-caption" id="lightbox-caption"></div>
+        </div>
+        <button class="lightbox-next" id="lightbox-next" aria-label="Next image"><i class="fa-solid fa-chevron-right"></i></button>
+    </div>
+
+    <!-- 7. CONTACT SECTION -->
+    <section id="contact" class="contact-section padding-y">
+        <div class="container">
+            <div class="section-header scroll-reveal">
+                <span class="subtitle">Connect With Us</span>
+                <h2 class="section-title">Schedule A Partnership Consultation</h2>
+                <div class="gold-divider"></div>
+            </div>
+            
+            <div class="contact-layout">
+                <!-- Form & Info Column -->
+                <div class="contact-forms-container">
+                    <!-- Info Cards Row -->
+                    <div class="contact-info-grid scroll-reveal">
+                        <div class="info-card glass-card">
+                            <i class="fa-solid fa-map-location-dot info-icon"></i>
+                            <h4 class="info-title">Headquarters</h4>
+                            <p class="info-text">Doha, State of Qatar</p>
+                        </div>
+                        <a href="tel:+97470681469" class="info-card glass-card hover-card">
+                            <i class="fa-solid fa-phone-volume info-icon"></i>
+                            <h4 class="info-title">Phone / WhatsApp</h4>
+                            <p class="info-text">+974 70681469</p>
+                        </a>
+                        <a href="mailto:princesslanka9@gmail.com" class="info-card glass-card hover-card">
+                            <i class="fa-solid fa-envelope-open-text info-icon"></i>
+                            <h4 class="info-title">Email Us</h4>
+                            <p class="info-text">princesslanka9@gmail.com</p>
+                        </a>
+                    </div>
+                    
+                    <!-- Contact Form Card -->
+                    <div class="form-wrapper glass-card scroll-reveal">
+                        <form id="contact-form" class="floating-label-form">
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="text" id="form-name" required placeholder=" ">
+                                    <label for="form-name">Full Name</label>
+                                </div>
+                                <div class="form-group">
+                                    <input type="email" id="form-email" required placeholder=" ">
+                                    <label for="form-email">Email Address</label>
+                                </div>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <input type="tel" id="form-phone" required placeholder=" ">
+                                    <label for="form-phone">Phone Number</label>
+                                </div>
+                                <div class="form-group select-group">
+                                    <select id="form-service" required>
+                                        <option value="" disabled selected hidden></option>
+                                        <option value="Hospitality">Hospitality Services</option>
+                                        <option value="Trading">Trading Services</option>
+                                        <option value="Cleaning">Cleaning Services</option>
+                                        <option value="Manpower">Manpower Supply</option>
+                                        <option value="Facility">Facility Management</option>
+                                        <option value="Delivery">Delivery & Support</option>
+                                        <option value="Other">Other Query</option>
+                                    </select>
+                                    <label for="form-service" class="select-label">Select Service Interested</label>
+                                    <i class="fa-solid fa-chevron-down select-arrow"></i>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group full-width">
+                                <textarea id="form-message" rows="5" required placeholder=" "></textarea>
+                                <label for="form-message">Detailed Requirements / Query</label>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-gold btn-full">Submit Inquiry <i class="fa-solid fa-paper-plane"></i></button>
+                        </form>
+                        
+                        <!-- Success Toast/Feedback Modal -->
+                        <div id="form-success-message" class="success-overlay">
+                            <div class="success-box">
+                                <div class="success-icon-circle">
+                                    <i class="fa-solid fa-check"></i>
+                                </div>
+                                <h3>Thank You!</h3>
+                                <p>Your message has been received. Our luxury hospitality consultant will contact you shortly.</p>
+                                <button id="close-success-btn" class="btn btn-gold btn-sm">Close</button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Map Column -->
+                <div class="contact-map-container scroll-reveal">
+                    <div class="map-wrapper glass-card">
+                        <!-- Embedded Google Map centered in Doha Qatar -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!11m18!1m12!1m3!1d115456.9660238128!2d51.42468351583344!3d25.286105822987178!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3e45c47fe8fcfc11%3A0x6e9f298e3cb8d9e2!2sDoha%2C%20Qatar!5e0!3m2!1sen!2slk!4v1700000000000!5m2!1sen!2slk" 
+                            width="100%" 
+                            height="100%" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Princess Lanka Doha Qatar Office Location map"
+                            id="gmap">
+                        </iframe>
+                    </div>
+                    
+                    <div class="direct-actions scroll-reveal">
+                        <a href="https://wa.me/97470681469" target="_blank" rel="noopener noreferrer" class="action-btn wa-action">
+                            <i class="fa-brands fa-whatsapp"></i> Chat On WhatsApp
+                        </a>
+                        <a href="mailto:princesslanka9@gmail.com" class="action-btn email-action">
+                            <i class="fa-regular fa-envelope"></i> Send Direct Email
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. FOOTER SECTION -->
+    <footer class="footer-section">
+        <div class="container footer-grid">
+            <!-- Branding Column -->
+            <div class="footer-col branding-col">
+                <a href="#home" class="logo-link footer-logo">
+                    <img src="logo.jpg" alt="Princess Lanka Logo" class="logo-img">
+                    <span class="logo-title">PRINCESS LANKA</span>
+                </a>
+                <p class="footer-desc">Providing supreme commercial trading, manpower supply, luxury hospitality, professional cleansing and facility maintenance services across Doha, Qatar.</p>
+                <div class="footer-social-icons">
+                    <a href="https://wa.me/97470681469" target="_blank" rel="noopener noreferrer" aria-label="Chat with Princess Lanka on WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+                    <a href="mailto:princesslanka9@gmail.com" aria-label="Email Princess Lanka"><i class="fa-regular fa-envelope"></i></a>
+                    <a href="tel:+97470681469" aria-label="Call Princess Lanka"><i class="fa-solid fa-phone"></i></a>
+                </div>
+            </div>
+            
+            <!-- Quick Links -->
+            <div class="footer-col">
+                <h4 class="footer-title">Quick Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="#home"><i class="fa-solid fa-chevron-right footer-icon"></i> Home</a></li>
+                    <li><a href="#about"><i class="fa-solid fa-chevron-right footer-icon"></i> About Us</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right footer-icon"></i> Services</a></li>
+                    <li><a href="#gallery"><i class="fa-solid fa-chevron-right footer-icon"></i> Gallery Portfolio</a></li>
+                    <li><a href="#contact"><i class="fa-solid fa-chevron-right footer-icon"></i> Contact Us</a></li>
+                </ul>
+            </div>
+            
+            <!-- Services Links -->
+            <div class="footer-col">
+                <h4 class="footer-title">Our Key Services</h4>
+                <ul class="footer-links">
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right footer-icon"></i> Hospitality Services</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right footer-icon"></i> Trading Operations</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right footer-icon"></i> Professional Cleaning</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right footer-icon"></i> Manpower Supply</a></li>
+                    <li><a href="#services"><i class="fa-solid fa-chevron-right footer-icon"></i> Facilities Management</a></li>
+                </ul>
+            </div>
+            
+            <!-- Contact Details -->
+            <div class="footer-col">
+                <h4 class="footer-title">Contact Information</h4>
+                <ul class="footer-contact-info">
+                    <li>
+                        <i class="fa-solid fa-location-dot footer-icon-gold"></i>
+                        <span>Doha, State of Qatar</span>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone footer-icon-gold"></i>
+                        <a href="tel:+97470681469">+974 70681469</a>
+                    </li>
+                    <li>
+                        <i class="fa-brands fa-whatsapp footer-icon-gold"></i>
+                        <a href="https://wa.me/97470681469" target="_blank" rel="noopener noreferrer">WhatsApp Support</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-envelope footer-icon-gold"></i>
+                        <a href="mailto:princesslanka9@gmail.com">princesslanka9@gmail.com</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="container footer-bottom-flex">
+                <p class="copyright-text">&copy; 2026 Princess Lanka Trading & Hospitality Service. All Rights Reserved.</p>
+                <p class="credit-text">Crafted for Elite Excellence in Qatar</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- FLOATING ACTION BUTTONS -->
+    <div class="floating-buttons-container">
+        <!-- Email Floating Button -->
+        <a href="mailto:princesslanka9@gmail.com" class="floating-btn float-email" aria-label="Send Email">
+            <i class="fa-regular fa-envelope"></i>
+            <span class="float-tooltip">Email Us</span>
+        </a>
+        
+        <!-- WhatsApp Floating Button -->
+        <a href="https://wa.me/97470681469" target="_blank" rel="noopener noreferrer" class="floating-btn float-whatsapp" aria-label="Open WhatsApp Chat">
+            <i class="fa-brands fa-whatsapp"></i>
+            <span class="float-tooltip">WhatsApp Now</span>
+        </a>
+    </div>
+
+    <!-- Custom Script File -->
+    <script src="script.js"></script>
+</body>
+</html>
